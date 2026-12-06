@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <title>Navegació TMB</title>
+    <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+    <link href="./styles.css" rel="stylesheet">
+  </head>
+  <body>
+    <main id="map" aria-label="Mapa de navegació"></main>
+    <section class="turn-overlay" aria-live="polite" aria-atomic="true">
+      <div id="turn-arrow" class="turn-arrow" aria-hidden="true">▲</div>
+      <div>
+        <div id="turn-distance" class="turn-distance">Carregant ruta…</div>
+        <div id="turn-instruction" class="turn-instruction">Espera un moment</div>
+      </div>
+    </section>
+    <div class="status-panel">
+      <span id="route-status">Carregant data/shapes.json…</span>
+      <span>Prem <kbd>S</kbd> per activar/desactivar el simulador</span>
+    </div>
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
